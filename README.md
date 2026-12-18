@@ -13,6 +13,15 @@
 
 ### 🛠️ Tech Stack
 
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=varshan0070&show_icons=true&theme=chartreuse-dark" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=varshan0070&layout=compact&theme=chartreuse-dark" height="165"/>
+</p>
+
 HTML • CSS • JavaScript • React • Python • Java • C • C++
 
 ### 🌐 Connect With Me
