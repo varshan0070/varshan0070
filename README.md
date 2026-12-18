@@ -87,8 +87,14 @@
   <img src="https://komarev.com/ghpvc/?username=varshan0070&label=Profile%20Views&color=39d353&style=for-the-badge"/>
 </p>
 
-⭐ Thanks for visiting my profile!
+<hr/>
 
----
+<h3 align="center">⭐ Thanks for visiting my profile!</h3>
 
-<h3 align="center">💚 Keep Learning | Keep Building | Keep Growing</h3>
+<p align="center">
+  💚 Keep Learning | Keep Building | Keep Growing
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:16a34a,100:39d353&height=120&section=footer"/>
+</p>
