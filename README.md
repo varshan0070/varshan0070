@@ -57,17 +57,26 @@
 
 ---
 
-## 🤝 Let's Connect
+---
+
+<h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/varshan-dev21/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="https://github.com/varshan0070">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
-</a>
+  <a href="https://www.linkedin.com/in/varshan-dev21/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/varshan0070">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+  </a>
 </p>
 
+---
+
+<h3 align="center">👀 Profile Visitors</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=varshan0070&label=Profile%20Views&color=39d353&style=for-the-badge"/>
+</p>
 
 ⭐ Thanks for visiting my profile!
 
