@@ -18,7 +18,7 @@ HTML • CSS • JavaScript • React • Python • Java • C • C++
 ### 🌐 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/varshan-dev21/
-- Portfolio: [Add your website link here](https://varshan-portfolio-kappa.vercel.app/)
+- Portfolio: https://varshan-portfolio-kappa.vercel.app/
 
 ---
 
