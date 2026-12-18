@@ -36,6 +36,38 @@
   <img src="https://ghchart.rshah.org/39d353/varshan0070" width="100%" alt="Contribution graph"/>
 </p>
 
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3>🌴 Explore Pondy</h3>
+<p>AI-powered tourism website showcasing Pondicherry's destinations, heritage and culture.</p>
+<a href="https://explore-pondy.vercel.app/">Live Demo</a>
+</td>
+<td width="50%">
+<h3>💻 Personal Portfolio</h3>
+<p>My personal portfolio showcasing my skills, projects and developer journey.</p>
+<a href="https://varshan-portfolio-kappa.vercel.app/">Live Demo</a>
+</td>
+</tr>
+</table>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+<a href="https://www.linkedin.com/in/varshan-dev21/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://github.com/varshan0070">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
 ### 🌐 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/varshan-dev21/
