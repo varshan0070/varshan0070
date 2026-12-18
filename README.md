@@ -1,16 +1,25 @@
-## Hi there 👋
+<h1 align="center">Hey, I'm Varshan 👋</h1>
 
-<!--
-**varshan0070/varshan0070** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Passionate Developer | Tech Enthusiast | Aspiring Freelancer</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+- 🚀 Passionate about building digital experiences.
+- 💻 Exploring Web Development and Software Engineering.
+- 🌱 Learning new technologies and improving every day.
+- 🤝 Open to freelance projects and collaborations.
+
+### 🛠️ Tech Stack
+
+HTML • CSS • JavaScript • React • Python • Java • C • C++
+
+### 🌐 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/varshan-dev21/
+- Portfolio: [Add your website link here](https://varshan-portfolio-kappa.vercel.app/)
+
+---
+
+⭐ Thanks for visiting my profile!
