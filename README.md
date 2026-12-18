@@ -91,10 +91,4 @@
 
 ---
 
-### 👀 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=varshan0070&label=Profile%20Views&color=39d353&style=flat" />
-</p>
-
 <h3 align="center">💚 Keep Learning | Keep Building | Keep Growing</h3>
