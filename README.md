@@ -1,14 +1,13 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:052e16,50:14532d,100:22c55e&height=180&section=header&text=VARSHAN&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=50"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:052e16,50:14532d,100:22c55e&height=180&section=header&text=VARSHAN&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%"/>
 
-<h3>Building things. Breaking limits. Learning every day.</h3>
+### Building things. Breaking limits. Learning every day.
 
-<p>
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-22c55e?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ROLE-DEVELOPER-14532d?style=flat-square"/>
-  <img src="https://img.shields.io/badge/MODE-CREATIVE-166534?style=flat-square"/>
-</p>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-22c55e?style=flat-square"/>
+<img src="https://img.shields.io/badge/ROLE-DEVELOPER-14532d?style=flat-square"/>
+<img src="https://img.shields.io/badge/MODE-CREATIVE-166534?style=flat-square"/>
 
 </div>
 
@@ -35,8 +34,9 @@ Starting my freelancing journey
 
 $ motto
 "Think. Build. Debug. Repeat."
+```
 
-### 👨‍💻 About Me
+### `> what_i_do`
 
 - 🚀 Passionate about building digital experiences.
 - 💻 Exploring Web Development and Software Engineering.
@@ -45,31 +45,31 @@ $ motto
 
 ---
 
-### 🛠️ Tech Stack
+### `> tech_stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,cpp,c,mysql,supabase,git,github,vscode,vercel&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,cpp,c,mysql,supabase,git,github,vscode,vercel&theme=dark"/>
 </p>
 
 ---
 
-### 📊 GitHub Stats
+### `> github_stats`
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=varshan0070&theme=github_dark" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=varshan0070&theme=github_dark" width="100%"/>
 </p>
 
 ---
 
-### 🔥 Streak Stats
+### `> streak_stats`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=varshan0070&theme=dark&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&dates=FFFFFF&hide_border=true" width="80%" />
+  <img src="https://streak-stats.demolab.com?user=varshan0070&theme=dark&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&dates=FFFFFF&hide_border=true" width="80%"/>
 </p>
 
 ---
 
-### 📈 Contribution Activity
+### `> contribution_activity`
 
 <p align="center">
   <img src="https://ghchart.rshah.org/39d353/varshan0070" width="100%" alt="Contribution graph"/>
@@ -77,7 +77,7 @@ $ motto
 
 ---
 
-## 🚀 Featured Projects
+### `> featured_projects`
 
 <table>
 <tr>
@@ -96,13 +96,7 @@ $ motto
 
 ---
 
----
-
-<h2 align="center">🌐 Connect With Me</h2>
-
----
-
-<h2 align="center">🌐 Connect With Me</h2>
+### `> connect_with_me`
 
 <p align="center">
   <a href="https://www.linkedin.com/in/varshan-dev21/">
@@ -112,8 +106,8 @@ $ motto
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
   <a href="mailto:varshan.dev21@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
   <a href="https://github.com/varshan0070">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
   </a>
@@ -121,10 +115,10 @@ $ motto
 
 ---
 
-<h3 align="center">👀 Profile Visitors</h3>
+### `> profile_visitors`
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=varshan0070&label=Profile%20Views&color=39d353&style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=varshan0070&label=PROFILE+VIEWS&color=39d353&style=for-the-badge"/>
 </p>
 
 <hr/>
@@ -136,5 +130,5 @@ $ motto
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:16a34a,100:39d353&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:16a34a,100:39d353&height=120&section=footer" width="100%"/>
 </p>
