@@ -68,12 +68,6 @@
 </a>
 </p>
 
-### 🌐 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/varshan-dev21/
-- Portfolio: https://varshan-portfolio-kappa.vercel.app/
-
----
 
 ⭐ Thanks for visiting my profile!
 
