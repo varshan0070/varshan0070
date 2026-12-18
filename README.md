@@ -13,6 +13,8 @@
 
 ### 🛠️ Tech Stack
 
+HTML • CSS • JavaScript • React • Python • Java • C • C++
+
 ---
 
 ### 📊 GitHub Stats
@@ -22,7 +24,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=varshan0070&layout=compact&theme=chartreuse-dark" height="165"/>
 </p>
 
-HTML • CSS • JavaScript • React • Python • Java • C • C++
+
 
 ### 🌐 Connect With Me
 
