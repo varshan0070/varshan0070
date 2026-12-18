@@ -21,8 +21,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=varshan0070&show_icons=true&theme=chartreuse-dark" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=varshan0070&layout=compact&theme=chartreuse-dark" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=varshan0070&theme=github_dark" width="100%" />
 </p>
 
 ### 📈 Contribution Activity
