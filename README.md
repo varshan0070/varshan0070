@@ -13,8 +13,9 @@
 
 ### 🛠️ Tech Stack
 
-HTML • CSS • JavaScript • React • Python • Java • C • C++
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,cpp,c,mysql,supabase,git,github,vscode,vercel&theme=dark" />
+</p>
 ---
 
 ### 📊 GitHub Stats
