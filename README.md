@@ -11,11 +11,14 @@
 - 🌱 Learning new technologies and improving every day.
 - 🤝 Open to freelance projects and collaborations.
 
+---
+
 ### 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,cpp,c,mysql,supabase,git,github,vscode,vercel&theme=dark" />
 </p>
+
 ---
 
 ### 📊 GitHub Stats
