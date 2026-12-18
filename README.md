@@ -1,8 +1,40 @@
-<h1 align="center">Hey, I'm Varshan 👋</h1>
+<div align="center">
 
-<h3 align="center">Passionate Developer | Tech Enthusiast | Aspiring Freelancer</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:052e16,50:14532d,100:22c55e&height=180&section=header&text=VARSHAN&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=50"/>
+
+<h3>Building things. Breaking limits. Learning every day.</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-22c55e?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ROLE-DEVELOPER-14532d?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MODE-CREATIVE-166534?style=flat-square"/>
+</p>
+
+</div>
 
 ---
+
+### `> whoami`
+
+```bash
+$ whoami
+Varshan K.
+
+$ location
+Puducherry, India
+
+$ interests
+Web Development
+Software Engineering
+AI & Data Science
+
+$ currently
+Building projects
+Exploring new technologies
+Starting my freelancing journey
+
+$ motto
+"Think. Build. Debug. Repeat."
 
 ### 👨‍💻 About Me
 
