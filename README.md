@@ -24,6 +24,12 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=varshan0070&theme=github_dark" width="100%" />
 </p>
 
+### 🔥 Streak Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=varshan0070&theme=dark&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&dates=FFFFFF&hide_border=true" width="80%" />
+</p>
+
 ### 📈 Contribution Activity
 
 <p align="center">
