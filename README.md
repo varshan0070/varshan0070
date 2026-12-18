@@ -25,10 +25,10 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=varshan0070&layout=compact&theme=chartreuse-dark" height="165"/>
 </p>
 
-### 📈 Contribution Graph
+### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=varshan0070&theme=github-compact&bg_color=000000&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=varshan0070&bg_color=0d1117&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true" width="100%" />
 </p>
 
 
