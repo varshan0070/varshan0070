@@ -94,7 +94,7 @@ $ motto
 <td width="50%">
 <h3>💻 Personal Portfolio</h3>
 <p>My personal portfolio showcasing my skills, projects and developer journey.</p>
-<a href="https://varshan-portfolio-kappa.vercel.app/">Live Demo ↗</a>
+<a href="https://portfolio-dsn4.vercel.app/">Live Demo ↗</a>
 </td>
 </tr>
 </table>
