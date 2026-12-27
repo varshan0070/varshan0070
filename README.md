@@ -73,14 +73,6 @@ $ motto
 
 ---
 
-<h2><font color="#22C55E">▣ CONTRIBUTION ACTIVITY</font></h2>
-
-<p align="center">
-<img src="https://ghchart.rshah.org/39d353/varshan0070" width="100%" alt="Contribution graph"/>
-</p>
-
----
-
 <h2><font color="#22C55E">✦ FEATURED PROJECTS</font></h2>
 
 <table width="100%">
