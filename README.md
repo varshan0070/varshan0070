@@ -37,7 +37,7 @@ class Developer:
         ]
 
     def motto(self):
-        return "Think. Build. Debug. Repeat."
+        return "Ideas Are Nothing Without Execution."
 ```
 
 
