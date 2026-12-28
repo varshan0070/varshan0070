@@ -15,28 +15,31 @@
 
 ---
 
+
 <h2><font color="#22C55E">◇ WHO AM I?</font></h2>
 
-```bash
-$ whoami
-Varshan K.
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Varshan K."
+        self.location = "Puducherry, India"
 
-$ location
-Puducherry, India
+        self.interests = [
+            "Web Development",
+            "Software Engineering",
+            "AI & Data Science"
+        ]
 
-$ interests
-Web Development
-Software Engineering
-AI & Data Science
+        self.currently = [
+            "Building projects",
+            "Exploring new technologies",
+            "Starting my freelancing journey"
+        ]
 
-$ currently
-Building projects
-Exploring new technologies
-Starting my freelancing journey
-
-$ motto
-"Think. Build. Debug. Repeat."
+    def motto(self):
+        return "Think. Build. Debug. Repeat."
 ```
+
 
 ---
 
